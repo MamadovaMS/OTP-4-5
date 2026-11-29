@@ -1,4 +1,5 @@
 // --- БИБЛИОТЕКИ ---
+// Лабораторная работа 5 - Dapper, логи, транзакции
 using Lab4_Polyclinic.Forms;
 using Lab4_Polyclinic.Repositories;
 using Lab4_Polyclinic.Repositories.Implementations;
