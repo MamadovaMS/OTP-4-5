@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: polyclinic_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: polyclinic_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - polyclinic_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+
+volumes:
+  polyclinic_data:
